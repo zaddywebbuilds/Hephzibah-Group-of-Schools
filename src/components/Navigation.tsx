@@ -54,7 +54,7 @@ export default function Navigation() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 shrink-0">
           <div className="relative w-14 h-14">
-            <Image
+            <Img
               src="/images/school-logo.png"
               alt="Hephzibah Group of Schools Logo"
               fill

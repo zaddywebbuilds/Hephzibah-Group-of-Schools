@@ -54,7 +54,7 @@ export default function FullGallery() {
             onClick={() => setLightbox(i)}
             aria-label={`View ${img.alt}`}
           >
-            <Image
+            <Img
               src={img.src}
               alt={img.alt}
               fill
@@ -99,7 +99,7 @@ export default function FullGallery() {
             </svg>
           </button>
           <div className="relative w-full max-w-4xl max-h-[85vh] mx-4" onClick={(e) => e.stopPropagation()}>
-            <Image
+            <Img
               src={filtered[lightbox].src}
               alt={filtered[lightbox].alt}
               width={1200}

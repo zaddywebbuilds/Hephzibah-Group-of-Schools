@@ -24,7 +24,7 @@ export default function GalleryPreview() {
             onClick={() => setLightbox(i)}
             aria-label={`View ${img.alt}`}
           >
-            <Image
+            <Img
               src={img.src}
               alt={img.alt}
               fill
@@ -76,7 +76,7 @@ export default function GalleryPreview() {
             className="relative w-full max-w-4xl max-h-[85vh] mx-4"
             onClick={(e) => e.stopPropagation()}
           >
-            <Image
+            <Img
               src={images[lightbox].src}
               alt={images[lightbox].alt}
               width={1200}

@@ -25,7 +25,7 @@ export default function ProprietressPage() {
           {/* Portrait */}
           <div className="lg:col-span-2">
             <div className="relative rounded-sm overflow-hidden shadow-2xl">
-              <Image
+              <Img
                 src="/images/proprietress-portrait.jpg"
                 alt="Pastor Mrs. Okeregbe Okiemute Elizabeth"
                 width={600}

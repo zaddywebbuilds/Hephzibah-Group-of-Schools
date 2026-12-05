@@ -87,7 +87,7 @@ export default function HomePage() {
         {/* Right image panel */}
         <div className="hidden lg:block absolute right-0 top-0 bottom-0 w-[48%]">
           <div className="relative h-full">
-            <Image
+            <Img
               src="/images/students-classroom-nursery.jpg"
               alt="Hephzibah Group of Schools students"
               fill
@@ -120,7 +120,7 @@ export default function HomePage() {
 
         {/* Mobile image */}
         <div className="absolute inset-0 lg:hidden opacity-20">
-          <Image
+          <Img
             src="/images/students-classroom-nursery.jpg"
             alt="Hephzibah Group of Schools"
             fill
@@ -190,7 +190,7 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <div className="relative h-96 lg:h-[520px] rounded-sm overflow-hidden shadow-2xl">
-                <Image
+                <Img
                   src="/images/teacher-nursery-students.jpg"
                   alt="Teacher with students at Hephzibah Group of Schools"
                   fill
@@ -338,7 +338,7 @@ export default function HomePage() {
             </h2>
             <div className="relative rounded-sm overflow-hidden mb-6 shadow-lg">
               <div className="relative h-72">
-                <Image
+                <Img
                   src="/images/proprietress-portrait.jpg"
                   alt="Pastor Mrs. Okeregbe Okiemute Elizabeth – Founder, Hephzibah Group of Schools"
                   fill
@@ -610,7 +610,7 @@ export default function HomePage() {
             </div>
             <div className="relative">
               <div className="relative h-96 lg:h-[480px] rounded-sm overflow-hidden shadow-2xl">
-                <Image
+                <Img
                   src="/images/school-building.jpg"
                   alt="Hephzibah Group of Schools building"
                   fill
@@ -645,7 +645,7 @@ export default function HomePage() {
       {/* ── FINAL CTA ────────────────────────────────── */}
       <section className="relative py-28 bg-[#102248] overflow-hidden">
         <div className="absolute inset-0">
-          <Image
+          <Img
             src="/images/students-writing-primary.jpg"
             alt="Students at Hephzibah"
             fill
