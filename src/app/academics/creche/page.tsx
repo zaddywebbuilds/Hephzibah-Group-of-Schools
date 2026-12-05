@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -41,7 +41,7 @@ export default function CrechePage() {
             </div>
           </div>
           <div className="relative h-96 rounded-sm overflow-hidden shadow-xl">
-            <Image src="/images/teacher-nursery-students.jpg" alt="Creche students at Hephzibah Group of Schools" fill className="object-cover" />
+            <Img src="/images/teacher-nursery-students.jpg" alt="Creche students at Hephzibah Group of Schools" fill className="object-cover" />
           </div>
         </div>
       </section>

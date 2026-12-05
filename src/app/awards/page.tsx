@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -12,7 +12,7 @@ export default function AwardsPage() {
     <>
       <section className="relative bg-[#102248] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <Image src="/images/awards-ceremony-crowd.jpg" alt="" fill className="object-cover" />
+          <Img src="/images/awards-ceremony-crowd.jpg" alt="" fill className="object-cover" />
         </div>
         <div className="relative max-w-7xl mx-auto px-4">
           <div className="text-[#C4891A] text-xs font-bold tracking-widest uppercase mb-3">Awards & Recognition</div>
@@ -38,10 +38,10 @@ export default function AwardsPage() {
           </div>
           <div className="space-y-3">
             <div className="relative h-64 rounded-sm overflow-hidden shadow-xl">
-              <Image src="/images/awards-ceremony-crowd.jpg" alt="Hephzibah awards ceremony" fill className="object-cover" />
+              <Img src="/images/awards-ceremony-crowd.jpg" alt="Hephzibah awards ceremony" fill className="object-cover" />
             </div>
             <div className="relative h-64 rounded-sm overflow-hidden shadow-xl">
-              <Image src="/images/proprietress-speaking.jpg" alt="Proprietress at school event" fill className="object-cover object-top" />
+              <Img src="/images/proprietress-speaking.jpg" alt="Proprietress at school event" fill className="object-cover object-top" />
             </div>
           </div>
         </div>

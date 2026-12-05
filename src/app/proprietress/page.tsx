@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -85,7 +85,7 @@ export default function ProprietressPage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
           <div className="relative h-80 rounded-sm overflow-hidden shadow-xl">
-            <Image src="/images/proprietress-speaking.jpg" alt="Pastor Mrs. Okeregbe at a school event" fill className="object-cover object-top" />
+            <Img src="/images/proprietress-speaking.jpg" alt="Pastor Mrs. Okeregbe at a school event" fill className="object-cover object-top" />
           </div>
           <div>
             <div className="flex items-center gap-3 mb-4">

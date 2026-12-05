@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -34,7 +34,7 @@ export default function SchoolLifePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 auto-rows-56">
             {photos.map((photo, i) => (
               <div key={i} className={`relative rounded-sm overflow-hidden card-hover ${i === 0 ? "col-span-2 row-span-2 h-auto min-h-72" : "h-56"}`}>
-                <Image src={photo.src} alt={photo.alt} fill className="object-cover" />
+                <Img src={photo.src} alt={photo.alt} fill className="object-cover" />
               </div>
             ))}
           </div>

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -62,7 +62,7 @@ export default function AcademicsPage() {
           {sections.map((s, i) => (
             <div key={s.name} className={`grid lg:grid-cols-2 gap-12 items-center ${i % 2 === 1 ? "lg:grid-flow-dense" : ""}`}>
               <div className={`relative h-80 rounded-sm overflow-hidden shadow-xl ${i % 2 === 1 ? "lg:col-start-2" : ""}`}>
-                <Image src={s.img} alt={s.name} fill className="object-cover" />
+                <Img src={s.img} alt={s.name} fill className="object-cover" />
               </div>
               <div>
                 <div className="inline-block text-xs font-bold px-3 py-1.5 rounded-full mb-4" style={{ background: s.color + "20", color: s.color }}>

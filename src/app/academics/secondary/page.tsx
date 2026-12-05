@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -26,13 +26,13 @@ export default function SecondaryPage() {
         <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
           <div className="grid grid-cols-2 gap-3">
             <div className="relative h-48 rounded-sm overflow-hidden shadow-lg">
-              <Image src="/images/students-computer-lab.jpg" alt="Secondary students in computer lab" fill className="object-cover" />
+              <Img src="/images/students-computer-lab.jpg" alt="Secondary students in computer lab" fill className="object-cover" />
             </div>
             <div className="relative h-48 rounded-sm overflow-hidden shadow-lg">
-              <Image src="/images/students-secondary-class.jpg" alt="Secondary students in class" fill className="object-cover" />
+              <Img src="/images/students-secondary-class.jpg" alt="Secondary students in class" fill className="object-cover" />
             </div>
             <div className="relative h-48 col-span-2 rounded-sm overflow-hidden shadow-lg">
-              <Image src="/images/students-vocational-sewing.jpg" alt="Students learning vocational skills" fill className="object-cover" />
+              <Img src="/images/students-vocational-sewing.jpg" alt="Students learning vocational skills" fill className="object-cover" />
             </div>
           </div>
           <div>

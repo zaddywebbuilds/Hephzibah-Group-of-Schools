@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 import FAQSection from "@/components/home/FAQSection";
 import GalleryPreview from "@/components/home/GalleryPreview";
@@ -303,7 +303,7 @@ export default function HomePage() {
                   className={`card-hover ${section.color} rounded-sm overflow-hidden block group`}
                 >
                   <div className="relative h-32 w-full">
-                    <Image src={section.img} alt={section.name} fill className="object-cover" />
+                    <Img src={section.img} alt={section.name} fill className="object-cover" />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   </div>
                   <div className="p-4">
@@ -444,19 +444,19 @@ export default function HomePage() {
           {/* Bento grid */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
             <div className="relative rounded-sm overflow-hidden h-56 md:row-span-2 md:h-auto card-hover">
-              <Image src="/images/students-desks-primary.jpg" alt="Primary students at their desks" fill className="object-cover" />
+              <Img src="/images/students-desks-primary.jpg" alt="Primary students at their desks" fill className="object-cover" />
             </div>
             <div className="relative rounded-sm overflow-hidden h-56 card-hover">
-              <Image src="/images/students-artwork-nursery.jpg" alt="Students with their artwork" fill className="object-cover" />
+              <Img src="/images/students-artwork-nursery.jpg" alt="Students with their artwork" fill className="object-cover" />
             </div>
             <div className="relative rounded-sm overflow-hidden h-56 card-hover">
-              <Image src="/images/students-computer-lab.jpg" alt="Students in the computer lab" fill className="object-cover" />
+              <Img src="/images/students-computer-lab.jpg" alt="Students in the computer lab" fill className="object-cover" />
             </div>
             <div className="relative rounded-sm overflow-hidden h-56 card-hover">
-              <Image src="/images/students-vocational-sewing.jpg" alt="Students learning vocational skills" fill className="object-cover" />
+              <Img src="/images/students-vocational-sewing.jpg" alt="Students learning vocational skills" fill className="object-cover" />
             </div>
             <div className="relative rounded-sm overflow-hidden h-56 card-hover">
-              <Image src="/images/students-secondary-class.jpg" alt="Secondary students in class" fill className="object-cover" />
+              <Img src="/images/students-secondary-class.jpg" alt="Secondary students in class" fill className="object-cover" />
             </div>
           </div>
         </div>
@@ -493,13 +493,13 @@ export default function HomePage() {
             </div>
             <div className="grid grid-cols-2 gap-3">
               <div className="relative h-56 rounded-sm overflow-hidden card-hover">
-                <Image src="/images/awards-ceremony-crowd.jpg" alt="Hephzibah awards ceremony" fill className="object-cover" />
+                <Img src="/images/awards-ceremony-crowd.jpg" alt="Hephzibah awards ceremony" fill className="object-cover" />
               </div>
               <div className="relative h-56 rounded-sm overflow-hidden card-hover">
-                <Image src="/images/proprietress-speaking.jpg" alt="School event" fill className="object-cover" />
+                <Img src="/images/proprietress-speaking.jpg" alt="School event" fill className="object-cover" />
               </div>
               <div className="relative h-56 col-span-2 rounded-sm overflow-hidden card-hover">
-                <Image src="/images/students-classroom-nursery.jpg" alt="Students at Hephzibah" fill className="object-cover object-center" />
+                <Img src="/images/students-classroom-nursery.jpg" alt="Students at Hephzibah" fill className="object-cover object-center" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#102248]/60 to-transparent" />
                 <div className="absolute bottom-4 left-4">
                   <div className="text-[#C4891A] text-xs font-bold uppercase tracking-wider">Knowledge and Excellence</div>

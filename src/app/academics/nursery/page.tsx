@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ export default function NurseryPage() {
       <section className="py-20 bg-[#FFFDF5]">
         <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
           <div className="relative h-96 rounded-sm overflow-hidden shadow-xl">
-            <Image src="/images/students-artwork-nursery.jpg" alt="Nursery students at Hephzibah" fill className="object-cover" />
+            <Img src="/images/students-artwork-nursery.jpg" alt="Nursery students at Hephzibah" fill className="object-cover" />
           </div>
           <div>
             <h2 className="text-[#102248] text-3xl font-black mb-6">Building Foundations Through Play and Discovery</h2>

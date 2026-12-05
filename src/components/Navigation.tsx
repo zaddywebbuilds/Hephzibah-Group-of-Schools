@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import Img from "@/components/Img";
 import { usePathname } from "next/navigation";
 
 const navLinks = [

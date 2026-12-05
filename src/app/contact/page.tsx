@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
@@ -73,7 +73,7 @@ export default function ContactPage() {
             </div>
             <div className="mt-10">
               <div className="relative h-56 rounded-sm overflow-hidden shadow-lg">
-                <Image src="/images/school-building.jpg" alt="Hephzibah Group of Schools" fill className="object-cover" />
+                <Img src="/images/school-building.jpg" alt="Hephzibah Group of Schools" fill className="object-cover" />
               </div>
             </div>
           </div>

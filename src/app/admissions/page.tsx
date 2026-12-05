@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 import AdmissionsForm from "@/components/AdmissionsForm";
 
@@ -31,7 +31,7 @@ export default function AdmissionsPage() {
     <>
       <section className="relative bg-[#102248] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-15">
-          <Image src="/images/students-desks-primary.jpg" alt="" fill className="object-cover" />
+          <Img src="/images/students-desks-primary.jpg" alt="" fill className="object-cover" />
         </div>
         <div className="relative max-w-7xl mx-auto px-4">
           <div className="text-[#C4891A] text-xs font-bold tracking-widest uppercase mb-3">Admissions</div>

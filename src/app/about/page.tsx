@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Img from "@/components/Img";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export default function AboutPage() {
       {/* Hero */}
       <section className="relative bg-[#102248] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-20">
-          <Image src="/images/school-building.jpg" alt="" fill className="object-cover" />
+          <Img src="/images/school-building.jpg" alt="" fill className="object-cover" />
         </div>
         <div className="relative max-w-7xl mx-auto px-4">
           <div className="text-[#C4891A] text-xs font-bold tracking-widest uppercase mb-3">About Us</div>
@@ -39,7 +39,7 @@ export default function AboutPage() {
           </div>
           <div className="relative">
             <div className="relative h-96 rounded-sm overflow-hidden shadow-2xl">
-              <Image src="/images/teacher-nursery-students.jpg" alt="Hephzibah Group of Schools" fill className="object-cover" />
+              <Img src="/images/teacher-nursery-students.jpg" alt="Hephzibah Group of Schools" fill className="object-cover" />
             </div>
             <div className="absolute -bottom-5 -right-5 bg-[#102248] text-white p-5 rounded-sm shadow-xl">
               <div className="text-[#C4891A] text-3xl font-black">2009</div>

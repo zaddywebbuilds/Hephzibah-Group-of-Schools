@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Image from "next/image";
+import Img from "@/components/Img";
 
 const categories = ["All", "Classroom", "Students", "Events", "School Building"];
 
