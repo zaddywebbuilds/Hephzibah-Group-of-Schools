@@ -1,32 +1,46 @@
 import Link from "next/link";
+import Img from "@/components/Img";
 
 export default function NotFound() {
   return (
-    <div className="min-h-[70vh] flex items-center justify-center bg-[#FFFDF5] px-4">
-      <div className="text-center max-w-lg">
-        <div className="text-8xl font-black text-[#102248]/10 leading-none mb-4">404</div>
-        <h1 className="text-[#102248] text-3xl font-black mb-4">Page Not Found</h1>
-        <p className="text-gray-500 mb-8 leading-relaxed">
-          The page you are looking for does not exist or may have been moved. Let us help you find what you need.
+    <section className="flex flex-col lg:flex-row">
+      <div className="bg-[#0C1933] w-full lg:w-[50%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-20 lg:py-28 min-h-[420px] lg:min-h-[620px]">
+        <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
+          Error 404
         </p>
-        <div className="flex flex-wrap justify-center gap-3">
-          <Link href="/" className="btn-gold px-6 py-3.5 rounded-sm text-sm font-bold inline-flex items-center gap-2">
-            Go to Homepage
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
-            </svg>
+        <h1 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2.5rem,5.5vw,4rem)]">
+          This page could not
+          <br />
+          <em className="font-light text-[#D4B36A]">be found.</em>
+        </h1>
+        <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] mb-10 max-w-[440px]">
+          The page you are looking for may have been moved or no longer exists.
+          Let us help you find your way back.
+        </p>
+        <div className="flex flex-wrap gap-3.5">
+          <Link
+            href="/"
+            className="bg-[#D4B36A] text-[#0C1933] text-[11px] font-bold uppercase tracking-[0.14em] px-7 py-4 hover:bg-white transition-colors"
+          >
+            Return Home
           </Link>
-          <Link href="/contact" className="btn-outline-white bg-[#102248] px-6 py-3.5 rounded-sm text-sm font-bold">
+          <Link
+            href="/contact"
+            className="border border-white/35 text-white text-[11px] font-bold uppercase tracking-[0.14em] px-7 py-4 hover:border-white hover:bg-white/5 transition-all"
+          >
             Contact Us
           </Link>
         </div>
-        <div className="mt-10 flex flex-wrap justify-center gap-4 text-xs text-gray-400">
-          <Link href="/about" className="hover:text-[#C4891A]">About Us</Link>
-          <Link href="/academics" className="hover:text-[#C4891A]">Academics</Link>
-          <Link href="/admissions" className="hover:text-[#C4891A]">Admissions</Link>
-          <Link href="/gallery" className="hover:text-[#C4891A]">Gallery</Link>
-        </div>
       </div>
-    </div>
+      <div className="relative w-full lg:w-[50%] h-[300px] sm:h-[400px] lg:h-auto lg:min-h-[620px]">
+        <Img
+          src="/images/school-building.jpg"
+          alt="The Hephzibah Group of Schools campus"
+          fill
+          sizes="(max-width: 1024px) 100vw, 50vw"
+          className="object-cover object-center"
+        />
+      </div>
+    </section>
   );
 }

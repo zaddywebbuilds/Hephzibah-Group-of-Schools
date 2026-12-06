@@ -4,83 +4,171 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Awards & Recognition",
-  description: "Hephzibah Group of Schools celebrates academic excellence, leadership and outstanding achievements through its annual award ceremony.",
+  description:
+    "Hephzibah Group of Schools celebrates academic performance, good conduct, leadership and commitment through its award ceremony.",
 };
+
+const categories = [
+  {
+    num: "01",
+    title: "Academic Performance",
+    desc: "Outstanding results and consistent dedication to academic excellence.",
+  },
+  {
+    num: "02",
+    title: "Good Conduct",
+    desc: "Demonstrating integrity, respect and exemplary behaviour.",
+  },
+  {
+    num: "03",
+    title: "Leadership",
+    desc: "Students who inspire, motivate and lead by example.",
+  },
+  {
+    num: "04",
+    title: "Commitment",
+    desc: "Consistent effort, perseverance and determination to succeed.",
+  },
+  {
+    num: "05",
+    title: "Creative Achievement",
+    desc: "Excellence in arts, creativity and expression.",
+  },
+  {
+    num: "06",
+    title: "Parental Support",
+    desc: "Celebrating parents and guardians who partner with us in every child's success.",
+  },
+];
 
 export default function AwardsPage() {
   return (
     <>
-      <section className="relative bg-[#102248] py-24 overflow-hidden">
-        <div className="absolute inset-0 opacity-20">
-          <Img src="/images/awards-ceremony-crowd.jpg" alt="" fill className="object-cover" />
+      {/* HERO */}
+      <section className="flex flex-col lg:flex-row">
+        <div className="bg-[#0C1933] w-full lg:w-[46%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
+          <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
+            Awards &amp; Recognition
+          </p>
+          <h1 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2.25rem,5vw,3.75rem)]">
+            Every achievement
+            <br />
+            <em className="font-light text-[#D4B36A]">deserves its moment.</em>
+          </h1>
+          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+            Recognising the achievements, dedication and outstanding
+            contributions of our students, teachers and wider school community.
+          </p>
         </div>
-        <div className="relative max-w-7xl mx-auto px-4">
-          <div className="text-[#C4891A] text-xs font-bold tracking-widest uppercase mb-3">Awards & Recognition</div>
-          <h1 className="text-white text-4xl sm:text-5xl font-black mb-4">Celebrating Effort. Rewarding Excellence.</h1>
-          <p className="text-white/70 max-w-2xl text-lg">Recognising the achievements, dedication and outstanding contributions of our students, teachers and community.</p>
-        </div>
-      </section>
-
-      <section className="py-20 bg-[#FFFDF5]">
-        <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <div className="flex items-center gap-3 mb-4">
-              <div className="h-px w-8 bg-[#C4891A]" />
-              <span className="text-[#C4891A] text-xs font-bold tracking-widest uppercase">Our Celebration of Excellence</span>
-            </div>
-            <h2 className="text-[#102248] text-3xl font-black mb-6">Every Achievement Deserves Recognition</h2>
-            <div className="space-y-4 text-gray-600 leading-relaxed">
-              <p>Our award ceremony is a special and deeply meaningful occasion in the Hephzibah calendar. It is a time dedicated to celebrating excellence, acknowledging hard work and honouring the outstanding achievements of our students across all sections of the school.</p>
-              <p>The ceremony recognises students who have demonstrated exceptional academic performance, good conduct, leadership and unwavering commitment to their studies and to the values of Hephzibah Group of Schools.</p>
-              <p>The ceremony also provides an important opportunity to appreciate the dedication of our teachers and the ongoing support of parents and guardians — whose involvement is a vital part of every child&apos;s success.</p>
-              <p>Guided by our motto, Knowledge and Excellence, we continue to celebrate success and inspire every learner to reach greater heights.</p>
-            </div>
-          </div>
-          <div className="space-y-3">
-            <div className="relative h-64 rounded-sm overflow-hidden shadow-xl">
-              <Img src="/images/awards-ceremony-crowd.jpg" alt="Hephzibah awards ceremony" fill className="object-cover" />
-            </div>
-            <div className="relative h-64 rounded-sm overflow-hidden shadow-xl">
-              <Img src="/images/proprietress-speaking.jpg" alt="Proprietress at school event" fill className="object-cover object-top" />
-            </div>
-          </div>
+        <div className="relative w-full lg:w-[54%] h-[320px] sm:h-[420px] lg:h-auto lg:min-h-[540px]">
+          <Img
+            src="/images/awards-ceremony-crowd.jpg"
+            alt="Pupils and families gathered at a Hephzibah awards ceremony"
+            fill
+            sizes="(max-width: 1024px) 100vw, 54vw"
+            className="object-cover object-center"
+            priority
+          />
         </div>
       </section>
 
-      <section className="py-20 bg-[#102248]">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-14">
-            <div className="text-[#C4891A] text-xs font-bold tracking-widest uppercase mb-3">What We Recognise</div>
-            <h2 className="text-white text-3xl font-black">Areas of Excellence We Celebrate</h2>
+      {/* CELEBRATION */}
+      <section className="flex flex-col lg:flex-row bg-[#F7F4ED]">
+        <div className="w-full lg:w-[56%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+          <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
+            Our Celebration of Excellence
+          </p>
+          <h2 className="text-[#0C1933] font-display font-normal leading-[1.03] mb-8 text-[clamp(1.9rem,3.8vw,3rem)]">
+            Celebrating effort.
+            <br />
+            <em className="font-light">Rewarding excellence.</em>
+          </h2>
+          <div className="space-y-5 max-w-[560px]">
+            <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.8]">
+              Our award ceremony is a special and deeply meaningful occasion in
+              the Hephzibah calendar. It is a time dedicated to celebrating
+              excellence, acknowledging hard work and honouring the outstanding
+              achievements of our students across all sections of the school.
+            </p>
+            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+              The ceremony recognises students who have demonstrated exceptional
+              academic performance, good conduct, leadership and unwavering
+              commitment to their studies and to the values of Hephzibah Group
+              of Schools.
+            </p>
+            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+              It also provides an important opportunity to appreciate the
+              dedication of our teachers and the ongoing support of parents and
+              guardians, whose involvement is a vital part of every child&apos;s
+              success.
+            </p>
+            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+              Guided by our motto, Knowledge and Excellence, we continue to
+              celebrate success and inspire every learner to reach greater
+              heights.
+            </p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-            {[
-              { icon: "📚", title: "Academic Performance", desc: "Outstanding results and consistent dedication to academic excellence." },
-              { icon: "🤝", title: "Good Conduct", desc: "Demonstrating integrity, respect and exemplary behaviour." },
-              { icon: "🌟", title: "Leadership", desc: "Students who inspire, motivate and lead by example." },
-              { icon: "💪", title: "Commitment", desc: "Consistent effort, perseverance and determination to succeed." },
-              { icon: "🎨", title: "Creative Achievement", desc: "Excellence in arts, creativity and expression." },
-              { icon: "👨‍👩‍👧", title: "Parental Support", desc: "Celebrating parents and guardians who partner with us in every child&apos;s success." },
-            ].map((item, i) => (
-              <div key={i} className="bg-white/5 border border-white/10 rounded-sm p-5">
-                <div className="text-2xl mb-3">{item.icon}</div>
-                <h3 className="text-white font-bold text-sm mb-2">{item.title}</h3>
-                <p className="text-white/60 text-xs leading-relaxed">{item.desc}</p>
+        </div>
+        <div className="relative w-full lg:w-[44%] h-[380px] sm:h-[480px] lg:h-auto lg:min-h-[680px]">
+          <Img
+            src="/images/proprietress-speaking.jpg"
+            alt="The Proprietress addressing the school at a ceremony"
+            fill
+            sizes="(max-width: 1024px) 100vw, 44vw"
+            className="object-cover object-top"
+          />
+        </div>
+      </section>
+
+      {/* CATEGORIES */}
+      <section className="bg-[#0C1933] px-7 sm:px-12 lg:px-16 py-16 lg:py-24">
+        <div className="max-w-[1320px] mx-auto">
+          <div className="max-w-[620px] mb-12">
+            <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
+              What We Recognise
+            </p>
+            <h2 className="text-white font-display font-normal leading-[1.03] text-[clamp(2rem,4vw,3.25rem)]">
+              Areas of excellence
+              <br />
+              <em className="font-light text-[#D4B36A]">we celebrate.</em>
+            </h2>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/12">
+            {categories.map((c) => (
+              <div
+                key={c.num}
+                className="border-r border-b border-white/12 px-7 py-9 lg:px-9 lg:py-11"
+              >
+                <div className="text-[#D4B36A] text-[11px] font-bold tracking-[0.16em] mb-5">
+                  {c.num}
+                </div>
+                <h3 className="text-white font-display text-[23px] font-normal mb-3 leading-snug">
+                  {c.title}
+                </h3>
+                <p className="text-white/50 text-[14px] leading-[1.75]">
+                  {c.desc}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-16 bg-white">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <h2 className="text-[#102248] text-3xl font-black mb-4">Be Part of the Hephzibah Story</h2>
-          <p className="text-gray-600 mb-8">Enrol your child in a school that celebrates every achievement and inspires every learner to reach their full potential.</p>
-          <Link href="/admissions" className="btn-gold px-8 py-4 rounded-sm text-sm font-bold inline-flex items-center gap-2">
+      {/* CTA */}
+      <section className="bg-[#174C40] px-7 sm:px-12 py-20 lg:py-24">
+        <div className="max-w-[700px] mx-auto text-center">
+          <h2 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2rem,4.4vw,3.25rem)]">
+            Be part of the Hephzibah story.
+          </h2>
+          <p className="text-white/70 text-[15px] lg:text-[17px] leading-[1.75] mb-10">
+            Enrol your child in a school that celebrates every achievement and
+            inspires every learner to reach their full potential.
+          </p>
+          <Link
+            href="/admissions"
+            className="inline-block bg-[#D4B36A] text-[#0C1933] text-[11px] font-bold uppercase tracking-[0.14em] px-9 py-4 hover:bg-white transition-colors"
+          >
             Enquire About Admission
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-            </svg>
           </Link>
         </div>
       </section>

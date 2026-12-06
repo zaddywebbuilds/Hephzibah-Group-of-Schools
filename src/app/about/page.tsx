@@ -4,103 +4,191 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: "Learn about Hephzibah Group of Schools – our history, educational philosophy and founding vision since September 2009.",
+  description:
+    "Learn about Hephzibah Group of Schools: our history, educational philosophy and founding vision since September 2009.",
 };
+
+const philosophy = [
+  {
+    num: "01",
+    title: "Academic Excellence",
+    desc: "Sound academic instruction that equips every learner with knowledge and intellectual confidence.",
+  },
+  {
+    num: "02",
+    title: "Moral Values",
+    desc: "Promoting good moral values and preparing learners to become responsible, productive members of society.",
+  },
+  {
+    num: "03",
+    title: "Character Formation",
+    desc: "Building character through discipline, integrity and a commitment to doing what is right.",
+  },
+  {
+    num: "04",
+    title: "Discipline",
+    desc: "A structured environment that cultivates self-discipline and accountability in every learner.",
+  },
+  {
+    num: "05",
+    title: "Talent Development",
+    desc: "Creating space for children to discover their unique abilities and develop their individual strengths.",
+  },
+  {
+    num: "06",
+    title: "Life Skills",
+    desc: "Preparing students for life beyond the classroom through practical, essential life skills.",
+  },
+];
 
 export default function AboutPage() {
   return (
     <>
-      {/* Hero */}
-      <section className="relative bg-[#102248] py-24 overflow-hidden">
-        <div className="absolute inset-0 opacity-20">
-          <Img src="/images/school-building.jpg" alt="" fill className="object-cover" />
+      {/* HERO */}
+      <section className="flex flex-col lg:flex-row">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
+          <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
+            About Us
+          </p>
+          <h1 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2.5rem,5.5vw,4.25rem)]">
+            Our story.
+          </h1>
+          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+            The values, history and founding vision that have shaped Hephzibah
+            Group of Schools since September 2009.
+          </p>
         </div>
-        <div className="relative max-w-7xl mx-auto px-4">
-          <div className="text-[#C4891A] text-xs font-bold tracking-widest uppercase mb-3">About Us</div>
-          <h1 className="text-white text-4xl sm:text-5xl font-black mb-4">Our Story</h1>
-          <p className="text-white/70 max-w-2xl text-lg">Discover the values, history and founding vision that have shaped Hephzibah Group of Schools since 2009.</p>
-        </div>
-      </section>
-
-      {/* History */}
-      <section className="py-20 bg-[#FFFDF5]">
-        <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <div className="flex items-center gap-3 mb-4">
-              <div className="h-px w-8 bg-[#C4891A]" />
-              <span className="text-[#C4891A] text-xs font-bold tracking-widest uppercase">Our History</span>
-            </div>
-            <h2 className="text-[#102248] text-3xl font-black mb-6">Founded on a Commitment to Quality Education</h2>
-            <div className="space-y-4 text-gray-600 leading-relaxed">
-              <p>Hephzibah Group of Schools was established in September 2009 by Pastor Mrs. Okeregbe Okiemute Elizabeth — a retired Permanent Secretary of the Post Primary Education Board (PPEB), Asaba, Delta State.</p>
-              <p>The school was founded out of a strong commitment to providing quality education and contributing to the academic and moral development of young people. From its inception, Hephzibah has been guided by the belief that education should go beyond classroom learning to include character formation, discipline, confidence and the development of essential life skills.</p>
-              <p>Over the years, the school has continued to provide educational opportunities through its Creche, Nursery, Primary and Secondary sections, creating a learning environment where children are encouraged to discover their abilities, develop their talents and strive for excellence.</p>
-            </div>
-          </div>
-          <div className="relative">
-            <div className="relative h-96 rounded-sm overflow-hidden shadow-2xl">
-              <Img src="/images/teacher-nursery-students.jpg" alt="Hephzibah Group of Schools" fill className="object-cover" />
-            </div>
-            <div className="absolute -bottom-5 -right-5 bg-[#102248] text-white p-5 rounded-sm shadow-xl">
-              <div className="text-[#C4891A] text-3xl font-black">2009</div>
-              <div className="text-white/70 text-xs font-semibold mt-1">Year Founded</div>
-            </div>
-          </div>
+        <div className="relative w-full lg:w-[52%] h-[300px] sm:h-[400px] lg:h-auto lg:min-h-[520px]">
+          <Img
+            src="/images/school-building.jpg"
+            alt="The Hephzibah Group of Schools campus"
+            fill
+            sizes="(max-width: 1024px) 100vw, 52vw"
+            className="object-cover object-center"
+            priority
+          />
         </div>
       </section>
 
-      {/* Philosophy */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-14">
-            <div className="flex items-center justify-center gap-3 mb-3">
-              <div className="h-px w-8 bg-[#C4891A]" />
-              <span className="text-[#C4891A] text-xs font-bold tracking-widest uppercase">Our Philosophy</span>
-              <div className="h-px w-8 bg-[#C4891A]" />
-            </div>
-            <h2 className="text-[#102248] text-3xl font-black">What We Stand For</h2>
+      {/* HISTORY */}
+      <section className="flex flex-col lg:flex-row bg-[#F7F4ED]">
+        <div className="relative w-full lg:w-[44%] h-[340px] sm:h-[440px] lg:h-auto lg:min-h-[620px] order-2 lg:order-1">
+          <Img
+            src="/images/teacher-nursery-students.jpg"
+            alt="A teacher working with young pupils at Hephzibah Group of Schools"
+            fill
+            sizes="(max-width: 1024px) 100vw, 44vw"
+            className="object-cover object-center"
+          />
+        </div>
+        <div className="w-full lg:w-[56%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center order-1 lg:order-2">
+          <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
+            Our History
+          </p>
+          <h2 className="text-[#0C1933] font-display font-normal leading-[1.02] mb-8 text-[clamp(2rem,4vw,3.25rem)]">
+            Founded on a commitment
+            <br />
+            <em className="font-light">to quality education.</em>
+          </h2>
+          <div className="space-y-5 max-w-[560px]">
+            <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.8]">
+              Hephzibah Group of Schools was established in September 2009 by
+              Pastor Mrs. Okeregbe Okiemute Elizabeth, a retired Permanent
+              Secretary of the Post Primary Education Board (PPEB), Asaba, Delta
+              State.
+            </p>
+            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+              The school was founded out of a strong commitment to providing
+              quality education and contributing to the academic and moral
+              development of young people. From its inception, Hephzibah has
+              been guided by the belief that education should go beyond
+              classroom learning to include character formation, discipline,
+              confidence and the development of essential life skills.
+            </p>
+            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+              Over the years, the school has continued to provide educational
+              opportunities through its Creche, Nursery, Primary and Secondary
+              sections, creating a learning environment where children are
+              encouraged to discover their abilities, develop their talents and
+              strive for excellence.
+            </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[
-              { title: "Academic Excellence", icon: "🎓", desc: "Sound academic instruction that equips every learner with knowledge and intellectual confidence." },
-              { title: "Moral Values", icon: "⚖️", desc: "Promoting good moral values and preparing learners to become responsible, productive members of society." },
-              { title: "Character Formation", icon: "✨", desc: "Building character through discipline, integrity and a commitment to doing what is right." },
-              { title: "Discipline", icon: "📐", desc: "A structured environment that cultivates self-discipline and accountability in every learner." },
-              { title: "Talent Development", icon: "🌱", desc: "Creating space for children to discover their unique abilities and develop their individual strengths." },
-              { title: "Life Skills", icon: "🏆", desc: "Preparing students for real-world success beyond the classroom through practical, essential life skills." },
-            ].map((item, i) => (
-              <div key={i} className="card-hover bg-[#FFFDF5] rounded-sm p-6 border border-gray-100">
-                <div className="text-3xl mb-3">{item.icon}</div>
-                <h3 className="text-[#102248] font-bold text-base mb-2">{item.title}</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">{item.desc}</p>
+        </div>
+      </section>
+
+      {/* PHILOSOPHY */}
+      <section className="bg-white">
+        <div className="max-w-[1320px] mx-auto px-7 sm:px-12 lg:px-16 pt-16 lg:pt-24 pb-10 lg:pb-14">
+          <div className="max-w-[620px]">
+            <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
+              Our Philosophy
+            </p>
+            <h2 className="text-[#0C1933] font-display font-normal leading-[1.02] text-[clamp(2rem,4vw,3.25rem)]">
+              What we stand for.
+            </h2>
+          </div>
+        </div>
+        <div className="max-w-[1320px] mx-auto px-7 sm:px-12 lg:px-16 pb-16 lg:pb-24">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E8E4DA]">
+            {philosophy.map((item) => (
+              <div
+                key={item.num}
+                className="border-r border-b border-[#E8E4DA] px-7 py-9 lg:px-9 lg:py-11"
+              >
+                <div className="text-[#D4B36A] text-[11px] font-bold tracking-[0.16em] mb-5">
+                  {item.num}
+                </div>
+                <h3 className="text-[#0C1933] font-display text-[24px] font-normal mb-3 leading-snug">
+                  {item.title}
+                </h3>
+                <p className="text-[#6B6E75] text-[14px] leading-[1.75]">
+                  {item.desc}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Motto */}
-      <section className="py-20 bg-[#102248]">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <div className="text-[#C4891A] text-xs font-bold tracking-widest uppercase mb-4">Our Motto</div>
-          <h2 className="text-white text-4xl sm:text-5xl font-black mb-6">
-            Knowledge and{" "}
-            <span className="text-[#C4891A] font-display italic">Excellence</span>
-          </h2>
-          <p className="text-white/70 text-lg leading-relaxed mb-10 max-w-2xl mx-auto">
-            Guided by our motto, Hephzibah Group of Schools continues to pursue its vision of nurturing young minds and building a strong foundation for a brighter future.
+      {/* MOTTO */}
+      <section className="flex flex-col lg:flex-row bg-[#0C1933]">
+        <div className="w-full lg:w-[50%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+          <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
+            Our Motto
           </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link href="/proprietress" className="btn-gold px-6 py-3.5 rounded-sm text-sm font-bold inline-flex items-center gap-2">
+          <h2 className="text-white font-display font-normal leading-[1.02] mb-7 text-[clamp(2.25rem,4.6vw,3.75rem)]">
+            Knowledge and
+            <br />
+            <em className="font-light text-[#D4B36A]">Excellence.</em>
+          </h2>
+          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.8] mb-10 max-w-[480px]">
+            Guided by our motto, Hephzibah Group of Schools continues to pursue
+            its vision of nurturing young minds and building a strong foundation
+            for a brighter future.
+          </p>
+          <div className="flex flex-wrap gap-3.5">
+            <Link
+              href="/proprietress"
+              className="bg-[#D4B36A] text-[#0C1933] text-[11px] font-bold uppercase tracking-[0.14em] px-7 py-4 hover:bg-white transition-colors"
+            >
               Meet Our Proprietress
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-              </svg>
             </Link>
-            <Link href="/admissions" className="btn-outline-white px-6 py-3.5 rounded-sm text-sm font-bold inline-flex items-center gap-2">
+            <Link
+              href="/admissions"
+              className="border border-white/35 text-white text-[11px] font-bold uppercase tracking-[0.14em] px-7 py-4 hover:border-white hover:bg-white/5 transition-all"
+            >
               Enquire About Admission
             </Link>
           </div>
+        </div>
+        <div className="relative w-full lg:w-[50%] h-[320px] sm:h-[420px] lg:h-auto lg:min-h-[540px]">
+          <Img
+            src="/images/students-secondary-class.jpg"
+            alt="Secondary students during a lesson at Hephzibah Group of Schools"
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover object-center"
+          />
         </div>
       </section>
     </>

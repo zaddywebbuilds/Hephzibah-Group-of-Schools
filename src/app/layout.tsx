@@ -1,17 +1,34 @@
 import type { Metadata } from "next";
+import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
 import TopBar from "@/components/TopBar";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import MobileActionBar from "@/components/MobileActionBar";
 
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+  display: "swap",
+});
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+  variable: "--font-manrope",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://zaddywebbuilds.github.io/Hephzibah-Group-of-Schools"),
   title: {
     default: "Hephzibah Group of Schools | Knowledge and Excellence",
     template: "%s | Hephzibah Group of Schools",
   },
   description:
-    "Hephzibah Group of Schools – nurturing young minds since 2009. Quality education from Creche to Secondary level, guided by the motto Knowledge and Excellence.",
+    "Hephzibah Group of Schools, nurturing young minds since 2009. Quality education from Creche to Secondary level, guided by the motto Knowledge and Excellence.",
   keywords: [
     "Hephzibah Group of Schools",
     "Hephzibah School",
@@ -38,7 +55,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="h-full">
+    <html
+      lang="en"
+      className={`h-full ${cormorant.variable} ${manrope.variable}`}
+    >
       <body className="min-h-full flex flex-col">
         <TopBar />
         <Navigation />
