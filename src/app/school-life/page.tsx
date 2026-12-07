@@ -90,7 +90,7 @@ export default function SchoolLifePage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             School Life
           </p>
@@ -99,7 +99,7 @@ export default function SchoolLifePage() {
             <br />
             <em className="font-light text-[#D4B36A]">Beyond expectations.</em>
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[460px]">
             A glimpse into the rich, varied experiences that make Hephzibah
             Group of Schools a place where every child truly belongs.
           </p>
@@ -146,7 +146,7 @@ export default function SchoolLifePage() {
       </section>
 
       {/* THEMES */}
-      <section className="bg-[#F7F4ED] px-7 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto">
           <div className="max-w-[620px] mb-12">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
@@ -180,12 +180,12 @@ export default function SchoolLifePage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#174C40] px-7 sm:px-12 py-20 lg:py-24">
+      <section className="bg-[#174C40] px-6 sm:px-12 py-20 lg:py-24">
         <div className="max-w-[700px] mx-auto text-center">
           <h2 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2rem,4.4vw,3.25rem)]">
             Want to see our school?
           </h2>
-          <p className="text-white/70 text-[15px] lg:text-[17px] leading-[1.75] mb-10">
+          <p className="text-white/70 text-[16px] lg:text-[17px] leading-[1.75] mb-10">
             Contact us to arrange a visit and experience Hephzibah Group of
             Schools in person.
           </p>

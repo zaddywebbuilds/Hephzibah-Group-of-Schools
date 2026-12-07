@@ -13,7 +13,7 @@ export default function GalleryPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[320px] lg:min-h-[460px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[320px] lg:min-h-[460px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Gallery
           </p>
@@ -22,7 +22,7 @@ export default function GalleryPage() {
             <br />
             <em className="font-light text-[#D4B36A]">our school.</em>
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[460px]">
             A look at everyday life at Hephzibah Group of Schools, from
             classrooms and creative work to ceremonies and our campus.
           </p>

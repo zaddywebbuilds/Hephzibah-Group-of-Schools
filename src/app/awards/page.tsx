@@ -46,7 +46,7 @@ export default function AwardsPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[46%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
+        <div className="bg-[#0C1933] w-full lg:w-[46%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Awards &amp; Recognition
           </p>
@@ -55,7 +55,7 @@ export default function AwardsPage() {
             <br />
             <em className="font-light text-[#D4B36A]">deserves its moment.</em>
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[460px]">
             Recognising the achievements, dedication and outstanding
             contributions of our students, teachers and wider school community.
           </p>
@@ -74,7 +74,7 @@ export default function AwardsPage() {
 
       {/* CELEBRATION */}
       <section className="flex flex-col lg:flex-row bg-[#F7F4ED]">
-        <div className="w-full lg:w-[56%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[56%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our Celebration of Excellence
           </p>
@@ -84,25 +84,25 @@ export default function AwardsPage() {
             <em className="font-light">Rewarding excellence.</em>
           </h2>
           <div className="space-y-5 max-w-[560px]">
-            <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.8]">
               Our award ceremony is a special and deeply meaningful occasion in
               the Hephzibah calendar. It is a time dedicated to celebrating
               excellence, acknowledging hard work and honouring the outstanding
               achievements of our students across all sections of the school.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               The ceremony recognises students who have demonstrated exceptional
               academic performance, good conduct, leadership and unwavering
               commitment to their studies and to the values of Hephzibah Group
               of Schools.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               It also provides an important opportunity to appreciate the
               dedication of our teachers and the ongoing support of parents and
               guardians, whose involvement is a vital part of every child&apos;s
               success.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               Guided by our motto, Knowledge and Excellence, we continue to
               celebrate success and inspire every learner to reach greater
               heights.
@@ -121,7 +121,7 @@ export default function AwardsPage() {
       </section>
 
       {/* CATEGORIES */}
-      <section className="bg-[#0C1933] px-7 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#0C1933] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto">
           <div className="max-w-[620px] mb-12">
             <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
@@ -155,12 +155,12 @@ export default function AwardsPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#174C40] px-7 sm:px-12 py-20 lg:py-24">
+      <section className="bg-[#174C40] px-6 sm:px-12 py-20 lg:py-24">
         <div className="max-w-[700px] mx-auto text-center">
           <h2 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2rem,4.4vw,3.25rem)]">
             Be part of the Hephzibah story.
           </h2>
-          <p className="text-white/70 text-[15px] lg:text-[17px] leading-[1.75] mb-10">
+          <p className="text-white/70 text-[16px] lg:text-[17px] leading-[1.75] mb-10">
             Enrol your child in a school that celebrates every achievement and
             inspires every learner to reach their full potential.
           </p>

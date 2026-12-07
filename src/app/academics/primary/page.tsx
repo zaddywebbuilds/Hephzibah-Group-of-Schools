@@ -13,7 +13,7 @@ export default function PrimaryPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[500px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[500px]">
           <Link
             href="/academics"
             className="inline-flex items-center gap-2 text-white/45 text-[10px] font-bold uppercase tracking-[0.18em] mb-8 hover:text-[#D4B36A] transition-colors w-fit"
@@ -31,7 +31,7 @@ export default function PrimaryPage() {
             <br />
             <em className="font-light text-[#D4B36A]">foundation for life.</em>
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[440px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[440px]">
             Developing knowledge, confidence, discipline and a lifelong love of
             learning.
           </p>
@@ -49,7 +49,7 @@ export default function PrimaryPage() {
       </section>
 
       {/* CONTENT */}
-      <section className="bg-[#F7F4ED] px-7 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto">
           <div className="max-w-[640px] mb-12 lg:mb-16">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
@@ -61,20 +61,20 @@ export default function PrimaryPage() {
               <em className="font-light">with character.</em>
             </h2>
             <div className="space-y-5">
-              <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.8]">
+              <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.8]">
                 Our Primary section is where the core foundations of academic
                 achievement are established. Children develop literacy,
                 numeracy, critical thinking and a broad range of knowledge
                 across key subject areas, taught in a structured and disciplined
                 environment that sets high but achievable expectations.
               </p>
-              <p className="text-[#44474D] text-[15px] leading-[1.8]">
+              <p className="text-[#44474D] text-[16px] leading-[1.8]">
                 Alongside academic instruction, our Primary students are guided
                 in developing self-discipline, responsibility, respect for
                 others and the confidence to participate fully in their
                 learning. Strong character and strong academics grow together.
               </p>
-              <p className="text-[#44474D] text-[15px] leading-[1.8]">
+              <p className="text-[#44474D] text-[16px] leading-[1.8]">
                 Our teachers are committed to making learning engaging and
                 meaningful, helping every child to develop a genuine love of
                 knowledge that will serve them throughout their education and
@@ -122,7 +122,7 @@ export default function PrimaryPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#174C40] px-7 sm:px-12 py-16 lg:py-20 text-center">
+      <section className="bg-[#174C40] px-6 sm:px-12 py-16 lg:py-20 text-center">
         <Link
           href="/admissions"
           className="inline-block bg-[#D4B36A] text-[#0C1933] text-[11px] font-bold uppercase tracking-[0.14em] px-9 py-4 hover:bg-white transition-colors"

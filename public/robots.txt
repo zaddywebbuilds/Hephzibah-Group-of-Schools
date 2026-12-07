@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hephzibahschools.com/sitemap.xml
+Sitemap: https://zaddywebbuilds.github.io/Hephzibah-Group-of-Schools/sitemap.xml

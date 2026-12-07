@@ -13,7 +13,7 @@ export default function CrechePage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[500px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[500px]">
           <Link
             href="/academics"
             className="inline-flex items-center gap-2 text-white/45 text-[10px] font-bold uppercase tracking-[0.18em] mb-8 hover:text-[#D4B36A] transition-colors w-fit"
@@ -29,7 +29,7 @@ export default function CrechePage() {
           <h1 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2.25rem,5vw,3.75rem)]">
             A gentle beginning.
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[440px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[440px]">
             A nurturing introduction to learning, discovery and early
             development for our youngest learners.
           </p>
@@ -48,7 +48,7 @@ export default function CrechePage() {
 
       {/* CONTENT */}
       <section className="flex flex-col lg:flex-row bg-[#F7F4ED]">
-        <div className="w-full lg:w-[54%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[54%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our Approach
           </p>
@@ -58,19 +58,19 @@ export default function CrechePage() {
             <em className="font-light">and stimulating.</em>
           </h2>
           <div className="space-y-5 max-w-[540px] mb-10">
-            <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.8]">
               Our Creche provides the warmest, most nurturing start to a
               child&apos;s educational journey. We understand that this is a
               special and significant transition, both for children and for
               parents, and we approach it with care, patience and dedication.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               Learning happens through exploration, play and gentle guidance.
               Children are supported in developing their early senses, social
               awareness, communication skills and confidence in a safe and
               welcoming environment.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               Every child is treated as an individual, with our team attentive
               to their unique pace of development, their needs and their
               personality. We work in close partnership with parents to ensure

@@ -52,7 +52,7 @@ export default function AcademicsPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[50%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
+        <div className="bg-[#0C1933] w-full lg:w-[50%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Academics
           </p>
@@ -61,7 +61,7 @@ export default function AcademicsPage() {
             <br />
             <em className="font-light text-[#D4B36A]">Every possibility.</em>
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[460px]">
             From Creche through Secondary, Hephzibah provides quality education
             at every stage of a child&apos;s development.
           </p>
@@ -100,7 +100,7 @@ export default function AcademicsPage() {
             />
           </div>
           <div
-            className={`w-full lg:w-[54%] px-7 sm:px-12 lg:px-16 xl:px-24 py-14 lg:py-24 flex flex-col justify-center ${
+            className={`w-full lg:w-[54%] px-6 sm:px-12 lg:px-16 xl:px-24 py-14 lg:py-24 flex flex-col justify-center ${
               i % 2 === 1 ? "order-1 lg:order-2" : "order-1"
             }`}
           >
@@ -115,7 +115,7 @@ export default function AcademicsPage() {
             <h2 className="text-[#0C1933] font-display font-normal leading-[1.02] mb-6 text-[clamp(2rem,4vw,3.25rem)]">
               {s.name}
             </h2>
-            <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.8] mb-9 max-w-[540px]">
+            <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.8] mb-9 max-w-[540px]">
               {s.desc}
             </p>
             <Link
@@ -137,12 +137,12 @@ export default function AcademicsPage() {
       ))}
 
       {/* CTA */}
-      <section className="bg-[#174C40] px-7 sm:px-12 py-20 lg:py-24">
+      <section className="bg-[#174C40] px-6 sm:px-12 py-20 lg:py-24">
         <div className="max-w-[700px] mx-auto text-center">
           <h2 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2rem,4.4vw,3.25rem)]">
             Ready to join our school?
           </h2>
-          <p className="text-white/70 text-[15px] lg:text-[17px] leading-[1.75] mb-10">
+          <p className="text-white/70 text-[16px] lg:text-[17px] leading-[1.75] mb-10">
             Contact us to learn about admission to any of our educational
             sections.
           </p>

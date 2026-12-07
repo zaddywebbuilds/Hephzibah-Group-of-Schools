@@ -30,7 +30,7 @@ export default function FAQSection() {
 
   return (
     <section className="bg-[#F7F4ED] grid lg:grid-cols-[0.8fr_1.2fr]">
-      <div className="px-7 sm:px-12 lg:px-16 xl:px-24 pt-16 lg:pt-24 pb-6 lg:pb-24 flex flex-col justify-center">
+      <div className="px-6 sm:px-12 lg:px-16 xl:px-24 pt-16 lg:pt-24 pb-6 lg:pb-24 flex flex-col justify-center">
         <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
           Common Questions
         </p>
@@ -39,7 +39,7 @@ export default function FAQSection() {
           <br />
           <em className="font-light">need to know.</em>
         </h2>
-        <p className="text-[#6B6E75] text-[15px] leading-[1.75] mb-8 max-w-[380px]">
+        <p className="text-[#6B6E75] text-[16px] leading-[1.75] mb-8 max-w-[380px]">
           Still have a question that isn&apos;t answered here? We would be glad
           to hear from you directly.
         </p>
@@ -59,7 +59,7 @@ export default function FAQSection() {
         </Link>
       </div>
 
-      <div className="px-7 sm:px-12 lg:px-16 xl:pr-24 xl:pl-0 pb-16 lg:py-24 flex flex-col justify-center">
+      <div className="px-6 sm:px-12 lg:px-16 xl:pr-24 xl:pl-0 pb-16 lg:py-24 flex flex-col justify-center">
         <div className="border-t border-[#DDD8CB]">
           {faqs.map((faq, i) => (
             <div key={i} className="border-b border-[#DDD8CB]">
@@ -87,7 +87,7 @@ export default function FAQSection() {
                   open === i ? "max-h-72 opacity-100" : "max-h-0 opacity-0"
                 }`}
               >
-                <p className="text-[#55585F] text-[14px] lg:text-[15px] leading-[1.8] pb-7 pr-10 max-w-[620px]">
+                <p className="text-[#55585F] text-[14px] lg:text-[16px] leading-[1.8] pb-7 pr-10 max-w-[620px]">
                   {faq.a}
                 </p>
               </div>

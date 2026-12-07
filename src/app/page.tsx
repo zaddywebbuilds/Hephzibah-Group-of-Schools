@@ -1,6 +1,7 @@
 import Img from "@/components/Img";
 import Link from "next/link";
 import FAQSection from "@/components/home/FAQSection";
+import Reveal from "@/components/Reveal";
 
 const programmes = [
   {
@@ -76,7 +77,7 @@ export default function HomePage() {
     <>
       {/* ───────────────── HERO ───────────────── */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[46%] flex flex-col justify-center px-7 sm:px-12 lg:px-14 xl:px-20 py-16 lg:py-24 min-h-[460px] lg:min-h-[660px]">
+        <div className="bg-[#0C1933] w-full lg:w-[46%] flex flex-col justify-center px-6 sm:px-12 lg:px-14 xl:px-20 py-16 lg:py-24 min-h-[460px] lg:min-h-[660px]">
           <p className="text-[#D4B36A] text-[10px] sm:text-[11px] font-bold tracking-[0.24em] uppercase mb-7">
             Nurturing Young Minds Since 2009
           </p>
@@ -85,7 +86,7 @@ export default function HomePage() {
             <br />
             <em className="text-[#D4B36A] font-light">Excellence tomorrow.</em>
           </h1>
-          <p className="text-white/65 text-[15px] sm:text-base lg:text-[17px] leading-relaxed mb-10 max-w-[440px]">
+          <p className="text-white/65 text-[16px] sm:text-base lg:text-[17px] leading-relaxed mb-10 max-w-[440px]">
             An education that builds brilliant minds, strong character and the
             confidence to shape a brighter future.
           </p>
@@ -138,7 +139,8 @@ export default function HomePage() {
 
       {/* ───────────────── OUR STORY ───────────────── */}
       <section className="flex flex-col lg:flex-row bg-[#F7F4ED]">
-        <div className="w-full lg:w-[52%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-28 flex flex-col justify-center">
+        <div className="w-full lg:w-[52%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-28 flex flex-col justify-center">
+          <Reveal>
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our Story
           </p>
@@ -147,12 +149,12 @@ export default function HomePage() {
             <br />
             <em className="font-light">A foundation for life.</em>
           </h2>
-          <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.75] mb-5 max-w-[520px]">
+          <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.75] mb-5 max-w-[520px]">
             Hephzibah Group of Schools was established in September 2009 with a
             clear conviction: that a child&apos;s education should build the mind
             and the character together.
           </p>
-          <p className="text-[#44474D] text-[15px] lg:text-[16px] leading-[1.75] mb-9 max-w-[520px]">
+          <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.75] mb-9 max-w-[520px]">
             From our earliest classes to our senior years, we combine sound
             academic instruction with discipline, moral grounding, confidence and
             the practical life skills that carry a child well beyond the
@@ -172,6 +174,7 @@ export default function HomePage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </Link>
+          </Reveal>
         </div>
         <div className="relative w-full lg:w-[48%] h-[320px] sm:h-[420px] lg:h-auto lg:min-h-[620px]">
           <Img
@@ -186,18 +189,18 @@ export default function HomePage() {
 
       {/* ───────────────── ACADEMICS ───────────────── */}
       <section className="bg-white">
-        <div className="max-w-[1320px] mx-auto px-7 sm:px-12 lg:px-16 pt-16 lg:pt-24 pb-12 lg:pb-16">
-          <div className="max-w-[640px]">
+        <div className="max-w-[1320px] mx-auto px-6 sm:px-12 lg:px-16 pt-16 lg:pt-24 pb-12 lg:pb-16">
+          <Reveal><div className="max-w-[640px]">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               The Hephzibah Journey
             </p>
             <h2 className="text-[#0C1933] font-display font-normal leading-[1.02] mb-5 text-[clamp(2.1rem,4.4vw,3.5rem)]">
               Growing with your child.
             </h2>
-            <p className="text-[#6B6E75] text-[15px] lg:text-[17px] leading-relaxed">
+            <p className="text-[#6B6E75] text-[16px] lg:text-[17px] leading-relaxed">
               From their first steps to their next great chapter.
             </p>
-          </div>
+          </div></Reveal>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-[#E8E4DA]">
@@ -252,7 +255,8 @@ export default function HomePage() {
 
       {/* ───────────────── SCHOOL LIFE ───────────────── */}
       <section className="bg-[#0C1933] grid lg:grid-cols-2">
-        <div className="px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+          <Reveal>
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             School Life
           </p>
@@ -261,7 +265,7 @@ export default function HomePage() {
             <br />
             <em className="font-light text-[#D4B36A]">Beyond expectations.</em>
           </h2>
-          <p className="text-white/60 text-[15px] lg:text-[17px] leading-[1.75] mb-5 max-w-[480px]">
+          <p className="text-white/60 text-[16px] lg:text-[17px] leading-[1.75] mb-5 max-w-[480px]">
             A Hephzibah education reaches past textbooks. Our pupils learn
             digitally, create freely, work with their hands and grow in
             confidence through everything they take on.
@@ -285,6 +289,7 @@ export default function HomePage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </Link>
+          </Reveal>
         </div>
 
         <div className="grid grid-cols-2">
@@ -320,7 +325,8 @@ export default function HomePage() {
             className="object-cover object-top"
           />
         </div>
-        <div className="w-full lg:w-[58%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[58%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+          <Reveal>
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Meet Our Proprietress
           </p>
@@ -329,12 +335,12 @@ export default function HomePage() {
             <br />
             <em className="font-light">to inspire.</em>
           </h2>
-          <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.75] mb-5 max-w-[540px]">
+          <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.75] mb-5 max-w-[540px]">
             Pastor Mrs. Okeregbe Okiemute Elizabeth, a retired Permanent
             Secretary of the Post Primary Education Board, Asaba, Delta State,
             founded Hephzibah Group of Schools in September 2009.
           </p>
-          <p className="text-[#44474D] text-[15px] leading-[1.75] mb-9 max-w-[540px]">
+          <p className="text-[#44474D] text-[16px] leading-[1.75] mb-9 max-w-[540px]">
             She brought with her a career spent inside Nigerian education and a
             conviction that a school should form character as deliberately as it
             teaches lessons. That founding vision still shapes every classroom
@@ -362,12 +368,14 @@ export default function HomePage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </Link>
+          </Reveal>
         </div>
       </section>
 
       {/* ───────────────── AWARDS ───────────────── */}
       <section className="flex flex-col lg:flex-row bg-[#0C1933]">
-        <div className="w-full lg:w-[46%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center order-2 lg:order-1">
+        <div className="w-full lg:w-[46%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center order-2 lg:order-1">
+          <Reveal>
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Awards &amp; Recognition
           </p>
@@ -376,7 +384,7 @@ export default function HomePage() {
             <br />
             <em className="font-light text-[#D4B36A]">deserves its moment.</em>
           </h2>
-          <p className="text-white/60 text-[15px] lg:text-[17px] leading-[1.75] mb-9 max-w-[480px]">
+          <p className="text-white/60 text-[16px] lg:text-[17px] leading-[1.75] mb-9 max-w-[480px]">
             Hephzibah sets aside time to honour what our pupils give: academic
             performance, good conduct, leadership, commitment and sheer effort.
             Recognition given sincerely is one of the surest ways to raise
@@ -396,6 +404,7 @@ export default function HomePage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </Link>
+          </Reveal>
         </div>
         <div className="relative w-full lg:w-[54%] h-[340px] sm:h-[440px] lg:h-auto lg:min-h-[560px] order-1 lg:order-2">
           <Img
@@ -412,15 +421,15 @@ export default function HomePage() {
       <FAQSection />
 
       {/* ───────────────── ADMISSIONS CTA ───────────────── */}
-      <section className="bg-[#174C40] px-7 sm:px-12 py-20 lg:py-28">
-        <div className="max-w-[760px] mx-auto text-center">
+      <section className="bg-[#174C40] px-6 sm:px-12 py-20 lg:py-28">
+        <Reveal><div className="max-w-[760px] mx-auto text-center">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Begin Their Journey
           </p>
           <h2 className="text-white font-display font-normal leading-[1.02] mb-7 text-[clamp(2.25rem,5vw,3.75rem)]">
             Their future begins here.
           </h2>
-          <p className="text-white/70 text-[15px] lg:text-[17px] leading-[1.75] mb-11 max-w-[560px] mx-auto">
+          <p className="text-white/70 text-[16px] lg:text-[17px] leading-[1.75] mb-11 max-w-[560px] mx-auto">
             Discover an educational environment that values knowledge, character
             and excellence at every stage of your child&apos;s development.
           </p>
@@ -444,7 +453,7 @@ export default function HomePage() {
               Call Our School
             </a>
           </div>
-        </div>
+        </div></Reveal>
       </section>
     </>
   );

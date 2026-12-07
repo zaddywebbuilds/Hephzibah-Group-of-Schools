@@ -22,7 +22,7 @@ const divisions = [
 export default function Footer() {
   return (
     <footer className="bg-[#0C1933] text-white">
-      <div className="max-w-[1320px] mx-auto px-7 sm:px-12 lg:px-16 pt-16 lg:pt-20 pb-12">
+      <div className="max-w-[1320px] mx-auto px-6 sm:px-12 lg:px-16 pt-16 lg:pt-20 pb-12">
         <div className="grid gap-12 lg:gap-10 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           {/* Identity */}
           <div>
@@ -147,7 +147,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="max-w-[1320px] mx-auto px-7 sm:px-12 lg:px-16 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="max-w-[1320px] mx-auto px-6 sm:px-12 lg:px-16 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-white/35 text-[12px]">
             &copy; {new Date().getFullYear()} Hephzibah Group of Schools. All
             rights reserved.

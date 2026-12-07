@@ -4,7 +4,7 @@ import Img from "@/components/Img";
 export default function NotFound() {
   return (
     <section className="flex flex-col lg:flex-row">
-      <div className="bg-[#0C1933] w-full lg:w-[50%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-20 lg:py-28 min-h-[420px] lg:min-h-[620px]">
+      <div className="bg-[#0C1933] w-full lg:w-[50%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-20 lg:py-28 min-h-[420px] lg:min-h-[620px]">
         <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
           Error 404
         </p>
@@ -13,7 +13,7 @@ export default function NotFound() {
           <br />
           <em className="font-light text-[#D4B36A]">be found.</em>
         </h1>
-        <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] mb-10 max-w-[440px]">
+        <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] mb-10 max-w-[440px]">
           The page you are looking for may have been moved or no longer exists.
           Let us help you find your way back.
         </p>

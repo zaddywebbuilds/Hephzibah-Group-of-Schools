@@ -13,7 +13,7 @@ export default function ContactPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[340px] lg:min-h-[480px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[340px] lg:min-h-[480px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Contact
           </p>
@@ -22,7 +22,7 @@ export default function ContactPage() {
             <br />
             <em className="font-light text-[#D4B36A]">hear from you.</em>
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[460px]">
             Whether you have a question about admissions, school programmes or
             anything else, our team is ready to help.
           </p>
@@ -40,7 +40,7 @@ export default function ContactPage() {
       </section>
 
       {/* DETAILS + FORM */}
-      <section className="bg-[#F7F4ED] px-7 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto grid lg:grid-cols-[0.85fr_1.15fr] gap-12 lg:gap-20">
           {/* Details */}
           <div>
@@ -75,13 +75,13 @@ export default function ContactPage() {
                 </div>
                 <a
                   href="mailto:okeregbeokiemute@gmail.com"
-                  className="block text-[#0C1933] text-[15px] hover:text-[#B08F3F] transition-colors break-all"
+                  className="block text-[#0C1933] text-[16px] hover:text-[#B08F3F] transition-colors break-all"
                 >
                   okeregbeokiemute@gmail.com
                 </a>
                 <a
                   href="mailto:elokes2000@yahoo.com"
-                  className="block text-[#0C1933] text-[15px] hover:text-[#B08F3F] transition-colors mt-2 break-all"
+                  className="block text-[#0C1933] text-[16px] hover:text-[#B08F3F] transition-colors mt-2 break-all"
                 >
                   elokes2000@yahoo.com
                 </a>
@@ -95,7 +95,7 @@ export default function ContactPage() {
                   href="https://wa.me/2348057924775"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#0C1933] text-[15px] hover:text-[#B08F3F] transition-colors"
+                  className="text-[#0C1933] text-[16px] hover:text-[#B08F3F] transition-colors"
                 >
                   Chat with us on WhatsApp
                 </a>
@@ -105,7 +105,7 @@ export default function ContactPage() {
                 <div className="text-[#B08F3F] text-[10px] font-bold tracking-[0.16em] uppercase mb-2.5">
                   Established
                 </div>
-                <p className="text-[#0C1933] text-[15px]">September 2009</p>
+                <p className="text-[#0C1933] text-[16px]">September 2009</p>
               </div>
             </div>
           </div>

@@ -39,7 +39,7 @@ export default function AdmissionsPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Admissions
           </p>
@@ -48,7 +48,7 @@ export default function AdmissionsPage() {
             <br />
             <em className="font-light text-[#D4B36A]">begins here.</em>
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] mb-10 max-w-[460px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] mb-10 max-w-[460px]">
             We welcome families who share our commitment to knowledge, character
             and excellence. Here is how to enrol your child at Hephzibah.
           </p>
@@ -80,7 +80,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* PROCESS */}
-      <section className="bg-[#F7F4ED] px-7 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto">
           <div className="max-w-[620px] mb-12">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
@@ -112,7 +112,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* SECTIONS */}
-      <section className="bg-white px-7 sm:px-12 lg:px-16 py-14 lg:py-20">
+      <section className="bg-white px-6 sm:px-12 lg:px-16 py-14 lg:py-20">
         <div className="max-w-[1320px] mx-auto">
           <h2 className="text-[#0C1933] font-display text-[26px] lg:text-[32px] font-normal mb-8">
             Sections accepting enrolment
@@ -145,7 +145,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* ENQUIRY FORM */}
-      <section id="enquiry" className="bg-[#F7F4ED] px-7 sm:px-12 lg:px-16 py-16 lg:py-24 scroll-mt-24">
+      <section id="enquiry" className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24 scroll-mt-24">
         <div className="max-w-[820px] mx-auto">
           <div className="mb-10">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
@@ -154,7 +154,7 @@ export default function AdmissionsPage() {
             <h2 className="text-[#0C1933] font-display font-normal leading-[1.03] mb-4 text-[clamp(2rem,4vw,3rem)]">
               Admissions enquiry.
             </h2>
-            <p className="text-[#6B6E75] text-[15px] leading-[1.75] max-w-[560px]">
+            <p className="text-[#6B6E75] text-[16px] leading-[1.75] max-w-[560px]">
               Complete the form and our admissions team will be in touch. You
               are also welcome to call or email the school directly.
             </p>

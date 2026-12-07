@@ -20,7 +20,7 @@ export default function ProprietressPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Our Proprietress
           </p>
@@ -29,7 +29,7 @@ export default function ProprietressPage() {
             <br />
             <em className="font-light text-[#D4B36A]">to inspire.</em>
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[460px]">
             The story of the educator who founded Hephzibah Group of Schools in
             September 2009.
           </p>
@@ -57,7 +57,7 @@ export default function ProprietressPage() {
             className="object-cover object-top"
           />
         </div>
-        <div className="w-full lg:w-[60%] px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[60%] px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 flex flex-col justify-center">
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             About the Founder
           </p>
@@ -71,7 +71,7 @@ export default function ProprietressPage() {
           </p>
 
           <div className="space-y-5 max-w-[580px] mb-10">
-            <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.8]">
               Pastor Mrs. Okeregbe Okiemute Elizabeth is the Founder and
               Proprietress of Hephzibah Group of Schools. She served as a
               Permanent Secretary of the Post Primary Education Board (PPEB),
@@ -79,7 +79,7 @@ export default function ProprietressPage() {
               service and deep commitment to the educational development of
               young people.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               With her extensive professional experience and passion for quality
               education, she established Hephzibah Group of Schools in September
               2009 with a clear vision: to provide a learning environment that
@@ -87,7 +87,7 @@ export default function ProprietressPage() {
               foundation, discipline and confidence that every child needs to
               succeed in life.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               Her understanding of education at both policy and institutional
               levels has deeply influenced the school&apos;s approach, combining
               academic rigour with character development, life skills and the
@@ -118,7 +118,7 @@ export default function ProprietressPage() {
       </section>
 
       {/* THE VISION */}
-      <section className="bg-[#0C1933] px-7 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#0C1933] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-20 items-center">
           <div>
             <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
@@ -131,13 +131,13 @@ export default function ProprietressPage() {
             </h2>
           </div>
           <div className="space-y-5">
-            <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.8]">
+            <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.8]">
               Her passion for academic excellence, discipline and the holistic
               development of children continues to inspire the school&apos;s
               commitment to nurturing young minds and preparing them for a
               successful future.
             </p>
-            <p className="text-white/50 text-[15px] leading-[1.8]">
+            <p className="text-white/50 text-[16px] leading-[1.8]">
               Under her leadership, Hephzibah Group of Schools has grown into an
               institution where every child is encouraged to discover their
               abilities, develop their talents and strive for greatness, guided

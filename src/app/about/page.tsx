@@ -46,14 +46,14 @@ export default function AboutPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-7 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             About Us
           </p>
           <h1 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2.5rem,5.5vw,4.25rem)]">
             Our story.
           </h1>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.75] max-w-[460px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.75] max-w-[460px]">
             The values, history and founding vision that have shaped Hephzibah
             Group of Schools since September 2009.
           </p>
@@ -81,7 +81,7 @@ export default function AboutPage() {
             className="object-cover object-center"
           />
         </div>
-        <div className="w-full lg:w-[56%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center order-1 lg:order-2">
+        <div className="w-full lg:w-[56%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center order-1 lg:order-2">
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our History
           </p>
@@ -91,13 +91,13 @@ export default function AboutPage() {
             <em className="font-light">to quality education.</em>
           </h2>
           <div className="space-y-5 max-w-[560px]">
-            <p className="text-[#44474D] text-[15px] lg:text-[17px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] lg:text-[17px] leading-[1.8]">
               Hephzibah Group of Schools was established in September 2009 by
               Pastor Mrs. Okeregbe Okiemute Elizabeth, a retired Permanent
               Secretary of the Post Primary Education Board (PPEB), Asaba, Delta
               State.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               The school was founded out of a strong commitment to providing
               quality education and contributing to the academic and moral
               development of young people. From its inception, Hephzibah has
@@ -105,7 +105,7 @@ export default function AboutPage() {
               classroom learning to include character formation, discipline,
               confidence and the development of essential life skills.
             </p>
-            <p className="text-[#44474D] text-[15px] leading-[1.8]">
+            <p className="text-[#44474D] text-[16px] leading-[1.8]">
               Over the years, the school has continued to provide educational
               opportunities through its Creche, Nursery, Primary and Secondary
               sections, creating a learning environment where children are
@@ -118,7 +118,7 @@ export default function AboutPage() {
 
       {/* PHILOSOPHY */}
       <section className="bg-white">
-        <div className="max-w-[1320px] mx-auto px-7 sm:px-12 lg:px-16 pt-16 lg:pt-24 pb-10 lg:pb-14">
+        <div className="max-w-[1320px] mx-auto px-6 sm:px-12 lg:px-16 pt-16 lg:pt-24 pb-10 lg:pb-14">
           <div className="max-w-[620px]">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               Our Philosophy
@@ -128,7 +128,7 @@ export default function AboutPage() {
             </h2>
           </div>
         </div>
-        <div className="max-w-[1320px] mx-auto px-7 sm:px-12 lg:px-16 pb-16 lg:pb-24">
+        <div className="max-w-[1320px] mx-auto px-6 sm:px-12 lg:px-16 pb-16 lg:pb-24">
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E8E4DA]">
             {philosophy.map((item) => (
               <div
@@ -152,7 +152,7 @@ export default function AboutPage() {
 
       {/* MOTTO */}
       <section className="flex flex-col lg:flex-row bg-[#0C1933]">
-        <div className="w-full lg:w-[50%] px-7 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[50%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our Motto
           </p>
@@ -161,7 +161,7 @@ export default function AboutPage() {
             <br />
             <em className="font-light text-[#D4B36A]">Excellence.</em>
           </h2>
-          <p className="text-white/65 text-[15px] lg:text-[17px] leading-[1.8] mb-10 max-w-[480px]">
+          <p className="text-white/65 text-[16px] lg:text-[17px] leading-[1.8] mb-10 max-w-[480px]">
             Guided by our motto, Hephzibah Group of Schools continues to pursue
             its vision of nurturing young minds and building a strong foundation
             for a brighter future.
