@@ -13,7 +13,7 @@ export default function SecondaryPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[500px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-12 sm:py-16 lg:py-24 min-h-0 lg:min-h-[500px]">
           <Link
             href="/academics"
             className="inline-flex items-center gap-2 text-white/45 text-[10px] font-bold uppercase tracking-[0.18em] mb-8 hover:text-[#D4B36A] transition-colors w-fit"
@@ -36,7 +36,7 @@ export default function SecondaryPage() {
             preparation for the future.
           </p>
         </div>
-        <div className="relative w-full lg:w-[52%] h-[300px] sm:h-[400px] lg:h-auto lg:min-h-[500px]">
+        <div className="relative w-full lg:w-[52%] h-[250px] sm:h-[400px] lg:h-auto lg:min-h-[500px]">
           <Img
             src="/images/students-secondary-class.jpg"
             alt="Secondary students during a lesson at Hephzibah Group of Schools"
@@ -49,9 +49,9 @@ export default function SecondaryPage() {
       </section>
 
       {/* CONTENT */}
-      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-12 sm:py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto">
-          <div className="max-w-[640px]">
+          <div className="max-w-[640px] reveal">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               Our Approach
             </p>
@@ -86,7 +86,7 @@ export default function SecondaryPage() {
       </section>
 
       {/* PHOTO PAIR */}
-      <section className="grid sm:grid-cols-2">
+      <section className="grid sm:grid-cols-2 reveal">
         <figure className="m-0 flex flex-col">
           <div className="relative aspect-[4/3]">
             <Img
@@ -122,7 +122,7 @@ export default function SecondaryPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#174C40] px-6 sm:px-12 py-16 lg:py-20 text-center">
+      <section className="bg-[#174C40] px-6 sm:px-12 py-12 sm:py-16 lg:py-20 text-center">
         <Link
           href="/admissions"
           className="inline-block bg-[#D4B36A] text-[#0C1933] text-[11px] font-bold uppercase tracking-[0.14em] px-9 py-4 hover:bg-white transition-colors"

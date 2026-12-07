@@ -13,7 +13,7 @@ export default function CrechePage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[500px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-12 sm:py-16 lg:py-24 min-h-0 lg:min-h-[500px]">
           <Link
             href="/academics"
             className="inline-flex items-center gap-2 text-white/45 text-[10px] font-bold uppercase tracking-[0.18em] mb-8 hover:text-[#D4B36A] transition-colors w-fit"
@@ -34,7 +34,7 @@ export default function CrechePage() {
             development for our youngest learners.
           </p>
         </div>
-        <div className="relative w-full lg:w-[52%] h-[300px] sm:h-[400px] lg:h-auto lg:min-h-[500px]">
+        <div className="relative w-full lg:w-[52%] h-[250px] sm:h-[400px] lg:h-auto lg:min-h-[500px]">
           <Img
             src="/images/teacher-nursery-students.jpg"
             alt="A teacher caring for young children at Hephzibah Group of Schools"
@@ -48,7 +48,7 @@ export default function CrechePage() {
 
       {/* CONTENT */}
       <section className="flex flex-col lg:flex-row bg-[#F7F4ED]">
-        <div className="w-full lg:w-[54%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[54%] px-6 sm:px-12 lg:px-16 xl:px-24 py-12 sm:py-16 lg:py-24 flex flex-col justify-center reveal">
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our Approach
           </p>
@@ -84,7 +84,7 @@ export default function CrechePage() {
             Enquire About Creche Admission
           </Link>
         </div>
-        <div className="relative w-full lg:w-[46%] h-[320px] sm:h-[420px] lg:h-auto lg:min-h-[600px]">
+        <div className="relative w-full lg:w-[46%] h-[260px] sm:h-[420px] lg:h-auto lg:min-h-[600px]">
           <Img
             src="/images/school-building.jpg"
             alt="The Hephzibah Group of Schools campus and facilities"

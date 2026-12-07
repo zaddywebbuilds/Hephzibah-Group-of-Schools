@@ -4,7 +4,7 @@ import Img from "@/components/Img";
 export default function NotFound() {
   return (
     <section className="flex flex-col lg:flex-row">
-      <div className="bg-[#0C1933] w-full lg:w-[50%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-20 lg:py-28 min-h-[420px] lg:min-h-[620px]">
+      <div className="bg-[#0C1933] w-full lg:w-[50%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-14 sm:py-20 lg:py-28 min-h-0 lg:min-h-[620px]">
         <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
           Error 404
         </p>
@@ -32,7 +32,7 @@ export default function NotFound() {
           </Link>
         </div>
       </div>
-      <div className="relative w-full lg:w-[50%] h-[300px] sm:h-[400px] lg:h-auto lg:min-h-[620px]">
+      <div className="relative w-full lg:w-[50%] h-[250px] sm:h-[400px] lg:h-auto lg:min-h-[620px]">
         <Img
           src="/images/school-building.jpg"
           alt="The Hephzibah Group of Schools campus"

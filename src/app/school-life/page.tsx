@@ -90,7 +90,7 @@ export default function SchoolLifePage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-12 sm:py-16 lg:py-24 min-h-0 lg:min-h-[520px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             School Life
           </p>
@@ -104,7 +104,7 @@ export default function SchoolLifePage() {
             Group of Schools a place where every child truly belongs.
           </p>
         </div>
-        <div className="relative w-full lg:w-[52%] h-[300px] sm:h-[400px] lg:h-auto lg:min-h-[520px]">
+        <div className="relative w-full lg:w-[52%] h-[250px] sm:h-[400px] lg:h-auto lg:min-h-[520px]">
           <Img
             src="/images/students-classroom-nursery.jpg"
             alt="Pupils of Hephzibah Group of Schools in their classroom"
@@ -118,7 +118,7 @@ export default function SchoolLifePage() {
 
       {/* EDITORIAL GRID */}
       <section className="bg-white">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 reveal">
           {grid.map((item) => (
             <figure
               key={item.src}
@@ -146,9 +146,9 @@ export default function SchoolLifePage() {
       </section>
 
       {/* THEMES */}
-      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-12 sm:py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto">
-          <div className="max-w-[620px] mb-12">
+          <div className="max-w-[620px] mb-12 reveal">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               Life at Hephzibah
             </p>
@@ -158,7 +158,7 @@ export default function SchoolLifePage() {
               <em className="font-light">Belonging.</em>
             </h2>
           </div>
-          <div className="grid md:grid-cols-3 border-t border-l border-[#DDD8CB]">
+          <div className="grid md:grid-cols-3 border-t border-l border-[#DDD8CB] reveal">
             {themes.map((t) => (
               <div
                 key={t.num}
@@ -180,8 +180,8 @@ export default function SchoolLifePage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#174C40] px-6 sm:px-12 py-20 lg:py-24">
-        <div className="max-w-[700px] mx-auto text-center">
+      <section className="bg-[#174C40] px-6 sm:px-12 py-14 sm:py-20 lg:py-24">
+        <div className="max-w-[700px] mx-auto text-center reveal">
           <h2 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2rem,4.4vw,3.25rem)]">
             Want to see our school?
           </h2>

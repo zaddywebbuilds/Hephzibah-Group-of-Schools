@@ -12,7 +12,7 @@ export default function GalleryPage() {
     <>
       {/* HERO — no photograph here: every image belongs to the grid below, and
           repeating one of them in a banner would show the same picture twice. */}
-      <section className="bg-[#0C1933] px-6 sm:px-12 lg:px-16 py-16 lg:py-20">
+      <section className="bg-[#0C1933] px-6 sm:px-12 lg:px-16 py-12 sm:py-16 lg:py-20">
         <div className="max-w-[1320px] mx-auto flex flex-col lg:flex-row lg:items-end lg:justify-between gap-7">
           <div>
             <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">

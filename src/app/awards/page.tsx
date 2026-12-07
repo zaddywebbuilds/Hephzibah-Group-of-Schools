@@ -46,7 +46,7 @@ export default function AwardsPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[46%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
+        <div className="bg-[#0C1933] w-full lg:w-[46%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-12 sm:py-16 lg:py-24 min-h-0 lg:min-h-[540px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Awards &amp; Recognition
           </p>
@@ -60,7 +60,7 @@ export default function AwardsPage() {
             contributions of our students, teachers and wider school community.
           </p>
         </div>
-        <div className="relative w-full lg:w-[54%] h-[320px] sm:h-[420px] lg:h-auto lg:min-h-[540px]">
+        <div className="relative w-full lg:w-[54%] h-[260px] sm:h-[420px] lg:h-auto lg:min-h-[540px]">
           <Img
             src="/images/awards-ceremony-crowd.jpg"
             alt="Pupils and families gathered at a Hephzibah awards ceremony"
@@ -74,7 +74,7 @@ export default function AwardsPage() {
 
       {/* CELEBRATION */}
       <section className="flex flex-col lg:flex-row bg-[#F7F4ED]">
-        <div className="w-full lg:w-[56%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[56%] px-6 sm:px-12 lg:px-16 xl:px-24 py-12 sm:py-16 lg:py-24 flex flex-col justify-center reveal">
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our Celebration of Excellence
           </p>
@@ -121,9 +121,9 @@ export default function AwardsPage() {
       </section>
 
       {/* CATEGORIES */}
-      <section className="bg-[#0C1933] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#0C1933] px-6 sm:px-12 lg:px-16 py-12 sm:py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto">
-          <div className="max-w-[620px] mb-12">
+          <div className="max-w-[620px] mb-12 reveal">
             <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               What We Recognise
             </p>
@@ -133,7 +133,7 @@ export default function AwardsPage() {
               <em className="font-light text-[#D4B36A]">we celebrate.</em>
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/12">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/12 reveal">
             {categories.map((c) => (
               <div
                 key={c.num}
@@ -155,8 +155,8 @@ export default function AwardsPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#174C40] px-6 sm:px-12 py-20 lg:py-24">
-        <div className="max-w-[700px] mx-auto text-center">
+      <section className="bg-[#174C40] px-6 sm:px-12 py-14 sm:py-20 lg:py-24">
+        <div className="max-w-[700px] mx-auto text-center reveal">
           <h2 className="text-white font-display font-normal leading-[1.02] mb-6 text-[clamp(2rem,4.4vw,3.25rem)]">
             Be part of the Hephzibah story.
           </h2>

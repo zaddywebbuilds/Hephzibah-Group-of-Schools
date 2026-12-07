@@ -39,7 +39,7 @@ export default function AdmissionsPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-12 sm:py-16 lg:py-24 min-h-0 lg:min-h-[540px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Admissions
           </p>
@@ -67,7 +67,7 @@ export default function AdmissionsPage() {
             </a>
           </div>
         </div>
-        <div className="relative w-full lg:w-[52%] h-[300px] sm:h-[400px] lg:h-auto lg:min-h-[540px]">
+        <div className="relative w-full lg:w-[52%] h-[250px] sm:h-[400px] lg:h-auto lg:min-h-[540px]">
           <Img
             src="/images/students-desks-primary.jpg"
             alt="Pupils at their desks at Hephzibah Group of Schools"
@@ -80,9 +80,9 @@ export default function AdmissionsPage() {
       </section>
 
       {/* PROCESS */}
-      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
+      <section className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-12 sm:py-16 lg:py-24">
         <div className="max-w-[1320px] mx-auto">
-          <div className="max-w-[620px] mb-12">
+          <div className="max-w-[620px] mb-12 reveal">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               How It Works
             </p>
@@ -90,7 +90,7 @@ export default function AdmissionsPage() {
               The admissions process.
             </h2>
           </div>
-          <div className="grid md:grid-cols-3 border-t border-l border-[#DDD8CB]">
+          <div className="grid md:grid-cols-3 border-t border-l border-[#DDD8CB] reveal">
             {steps.map((s) => (
               <div
                 key={s.num}
@@ -117,7 +117,7 @@ export default function AdmissionsPage() {
           <h2 className="text-[#0C1933] font-display text-[26px] lg:text-[32px] font-normal mb-8">
             Sections accepting enrolment
           </h2>
-          <div className="grid grid-cols-2 lg:grid-cols-4 border-t border-l border-[#E8E4DA]">
+          <div className="grid grid-cols-2 lg:grid-cols-4 border-t border-l border-[#E8E4DA] reveal">
             {sections.map((s) => (
               <Link
                 key={s.name}
@@ -145,8 +145,8 @@ export default function AdmissionsPage() {
       </section>
 
       {/* ENQUIRY FORM */}
-      <section id="enquiry" className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-16 lg:py-24 scroll-mt-24">
-        <div className="max-w-[820px] mx-auto">
+      <section id="enquiry" className="bg-[#F7F4ED] px-6 sm:px-12 lg:px-16 py-12 sm:py-16 lg:py-24 scroll-mt-24">
+        <div className="max-w-[820px] mx-auto reveal">
           <div className="mb-10">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               Get in Touch

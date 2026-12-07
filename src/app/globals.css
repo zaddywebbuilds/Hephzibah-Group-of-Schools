@@ -18,6 +18,10 @@
 
 * { box-sizing: border-box; }
 
+/* <picture> is only a wrapper for the srcset; it must not create a box of its
+   own, so the <img> lays out exactly as a direct child would. */
+picture { display: contents; }
+
 html { scroll-behavior: smooth; }
 
 body {
@@ -58,18 +62,25 @@ h1, h2, h3, h4, h5, h6 {
 .nav-link:hover::after, .nav-link.active::after { width: 100%; }
 .nav-link:hover, .nav-link.active { color: #D4B36A; }
 
-/* Scroll reveal, driven by the Reveal component */
+/* Scroll reveal, driven by RevealScope */
 .reveal {
   opacity: 0;
   transform: translateY(26px);
   transition: opacity 0.85s cubic-bezier(0.22, 0.61, 0.36, 1),
               transform 0.85s cubic-bezier(0.22, 0.61, 0.36, 1);
-  will-change: opacity, transform;
 }
 .reveal-in {
   opacity: 1;
   transform: none;
 }
+
+/* Stagger for siblings in a grid */
+.reveal-d1 { transition-delay: 0.09s; }
+.reveal-d2 { transition-delay: 0.18s; }
+.reveal-d3 { transition-delay: 0.27s; }
+
+/* No JavaScript: never leave the page blank */
+.no-js .reveal { opacity: 1; transform: none; }
 
 /* Lightbox overlay */
 .lightbox-overlay {
@@ -94,7 +105,9 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Reduce motion */
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal, .reveal-d1, .reveal-d2, .reveal-d3 {
+    opacity: 1; transform: none; transition: none; transition-delay: 0s;
+  }
   * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
 

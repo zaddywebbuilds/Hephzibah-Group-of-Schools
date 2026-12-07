@@ -20,7 +20,7 @@ export default function ProprietressPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[540px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-12 sm:py-16 lg:py-24 min-h-0 lg:min-h-[540px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             Our Proprietress
           </p>
@@ -34,7 +34,7 @@ export default function ProprietressPage() {
             September 2009.
           </p>
         </div>
-        <div className="relative w-full lg:w-[52%] h-[340px] sm:h-[440px] lg:h-auto lg:min-h-[540px]">
+        <div className="relative w-full lg:w-[52%] h-[270px] sm:h-[440px] lg:h-auto lg:min-h-[540px]">
           <Img
             src="/images/proprietress-speaking.jpg"
             alt="Pastor Mrs. Okeregbe Okiemute Elizabeth addressing a school gathering"
@@ -57,7 +57,7 @@ export default function ProprietressPage() {
             className="object-cover object-top"
           />
         </div>
-        <div className="w-full lg:w-[60%] px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[60%] px-6 sm:px-12 lg:px-16 xl:px-20 py-12 sm:py-16 lg:py-24 flex flex-col justify-center reveal">
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             About the Founder
           </p>
@@ -118,8 +118,8 @@ export default function ProprietressPage() {
       </section>
 
       {/* THE VISION */}
-      <section className="bg-[#0C1933] px-6 sm:px-12 lg:px-16 py-16 lg:py-24">
-        <div className="max-w-[1320px] mx-auto grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-20 items-center">
+      <section className="bg-[#0C1933] px-6 sm:px-12 lg:px-16 py-12 sm:py-16 lg:py-24">
+        <div className="max-w-[1320px] mx-auto grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-20 items-center reveal">
           <div>
             <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               The Vision

@@ -46,7 +46,7 @@ export default function AboutPage() {
     <>
       {/* HERO */}
       <section className="flex flex-col lg:flex-row">
-        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-16 lg:py-24 min-h-[360px] lg:min-h-[520px]">
+        <div className="bg-[#0C1933] w-full lg:w-[48%] flex flex-col justify-center px-6 sm:px-12 lg:px-16 xl:px-20 py-12 sm:py-16 lg:py-24 min-h-0 lg:min-h-[520px]">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-6">
             About Us
           </p>
@@ -58,7 +58,7 @@ export default function AboutPage() {
             Group of Schools since September 2009.
           </p>
         </div>
-        <div className="relative w-full lg:w-[52%] h-[300px] sm:h-[400px] lg:h-auto lg:min-h-[520px]">
+        <div className="relative w-full lg:w-[52%] h-[250px] sm:h-[400px] lg:h-auto lg:min-h-[520px]">
           <Img
             src="/images/school-building.jpg"
             alt="The Hephzibah Group of Schools campus"
@@ -72,7 +72,7 @@ export default function AboutPage() {
 
       {/* HISTORY */}
       <section className="flex flex-col lg:flex-row bg-[#F7F4ED]">
-        <div className="relative w-full lg:w-[44%] h-[340px] sm:h-[440px] lg:h-auto lg:min-h-[620px] order-2 lg:order-1">
+        <div className="relative w-full lg:w-[44%] h-[270px] sm:h-[440px] lg:h-auto lg:min-h-[620px] order-2 lg:order-1">
           <Img
             src="/images/teacher-nursery-students.jpg"
             alt="A teacher working with young pupils at Hephzibah Group of Schools"
@@ -81,7 +81,7 @@ export default function AboutPage() {
             className="object-cover object-center"
           />
         </div>
-        <div className="w-full lg:w-[56%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center order-1 lg:order-2">
+        <div className="w-full lg:w-[56%] px-6 sm:px-12 lg:px-16 xl:px-24 py-12 sm:py-16 lg:py-24 flex flex-col justify-center order-1 lg:order-2 reveal">
           <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our History
           </p>
@@ -119,7 +119,7 @@ export default function AboutPage() {
       {/* PHILOSOPHY */}
       <section className="bg-white">
         <div className="max-w-[1320px] mx-auto px-6 sm:px-12 lg:px-16 pt-16 lg:pt-24 pb-10 lg:pb-14">
-          <div className="max-w-[620px]">
+          <div className="max-w-[620px] reveal">
             <p className="text-[#B08F3F] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
               Our Philosophy
             </p>
@@ -129,7 +129,7 @@ export default function AboutPage() {
           </div>
         </div>
         <div className="max-w-[1320px] mx-auto px-6 sm:px-12 lg:px-16 pb-16 lg:pb-24">
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E8E4DA]">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[#E8E4DA] reveal">
             {philosophy.map((item) => (
               <div
                 key={item.num}
@@ -152,7 +152,7 @@ export default function AboutPage() {
 
       {/* MOTTO */}
       <section className="flex flex-col lg:flex-row bg-[#0C1933]">
-        <div className="w-full lg:w-[50%] px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 flex flex-col justify-center">
+        <div className="w-full lg:w-[50%] px-6 sm:px-12 lg:px-16 xl:px-24 py-12 sm:py-16 lg:py-24 flex flex-col justify-center reveal">
           <p className="text-[#D4B36A] text-[10px] font-bold tracking-[0.24em] uppercase mb-5">
             Our Motto
           </p>
@@ -181,7 +181,7 @@ export default function AboutPage() {
             </Link>
           </div>
         </div>
-        <div className="relative w-full lg:w-[50%] h-[320px] sm:h-[420px] lg:h-auto lg:min-h-[540px]">
+        <div className="relative w-full lg:w-[50%] h-[260px] sm:h-[420px] lg:h-auto lg:min-h-[540px]">
           <Img
             src="/images/students-secondary-class.jpg"
             alt="Secondary students during a lesson at Hephzibah Group of Schools"
